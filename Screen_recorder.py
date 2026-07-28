@@ -21,3 +21,6 @@ while True:
 	frame = cv2.cvtColor(frame_1, cv2.COLOR_BGR2RGB)
 	output.write(frame)
 	
+	current_time = time.time()
+	if current_time >= end_time:
+		break
