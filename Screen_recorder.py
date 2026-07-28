@@ -24,3 +24,6 @@ while True:
 	current_time = time.time()
 	if current_time >= end_time:
 		break
+
+	output.release()
+	print("Screen recording completed and saved as SC1.avi")
