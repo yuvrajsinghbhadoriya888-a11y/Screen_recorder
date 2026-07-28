@@ -10,3 +10,7 @@ dim = (width, height)
 
 f = cv2.VideoWriter_fourcc(*"XVID")
 output = cv2.VideoWriter("SC1.avi", f, 10.0, dim)
+
+start_time = time.time()
+duration = 10
+end_time = start_time + duration
