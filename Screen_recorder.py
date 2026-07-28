@@ -16,27 +16,8 @@ duration = 10
 end_time = start_time + duration 
 
 while True:
-	# capture the screen
-	img = pyautogui.screenshot()
-	frame = np.array(img)
-	# convert RGB to BGR for OpenCV
-	frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
-
-	# write the frame
+	image = pyautogui.screenshot()
+	frame_1 = np.array(image)
+	frame = cv2.cvtColor(frame_1, cv2.COLOR_BGR2RGB)
 	output.write(frame)
-
-	# optional: display (can be commented out if not needed)
-	cv2.imshow('Screen Recorder', frame)
-
-	# stop after duration
-	if time.time() > end_time:
-		break
-
-	# allow exit on 'q'
-	if cv2.waitKey(1) & 0xFF == ord('q'):
-		break
-
-# cleanup
-output.release()
-cv2.destroyAllWindows()
-
+	
